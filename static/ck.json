@@ -1,0 +1,15 @@
+{
+	"slug": "break-up-letters",
+	"name": "The Break Up Letters",
+	"version": "1.0.0",
+	"blurb": "A yearly series of photo-poems tied to new and full moon cycles, gathered into chapbooks for each year from 2018 onward.",
+	"repo": "wolfwdavid/ck-break-up-letters",
+	"live": "https://wolfwdavid.github.io/ck-break-up-letters/",
+	"data": {
+		"kind": "collection",
+		"notes": 11,
+		"images": 175,
+		"documents": 2,
+		"media": 4
+	}
+}
